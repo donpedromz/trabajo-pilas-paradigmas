@@ -1,0 +1,5 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+trabajo_pila_paradigmas,structures,Stack,4,72,1,5,1,19,1,7,0,5
+trabajo_pila_paradigmas,structures,StackNode,0,9,0,0,0,4,0,1,0,1
+trabajo_pila_paradigmas,main,Operations,16,84,3,23,6,15,5,12,2,1
+trabajo_pila_paradigmas,exceptions,EmptyStackException,8,0,0,0,4,0,2,0,2,0

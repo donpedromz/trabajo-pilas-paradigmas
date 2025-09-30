@@ -1,0 +1,4 @@
+main\Operations.class
+structures\Stack.class
+exceptions\EmptyStackException.class
+structures\StackNode.class
